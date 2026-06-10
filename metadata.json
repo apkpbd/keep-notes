@@ -1,0 +1,6 @@
+{
+  "name": "Keep Notes",
+  "description": "A feature-rich, high-fidelity note-taking app styled like Google Keep with color options, custom labels, pins, search, archive, and trash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
